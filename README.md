@@ -81,4 +81,4 @@ A simple CNN is used as a starting point to establish reference performance.
   The official page for the CIFAR-10 dataset — covers its composition, class definitions, and download instructions.
   
 - [TensorFlow — Convolutional Neural Network tutorial](https://www.tensorflow.org/tutorials/images/cnn)  
-  Official Keras tutorial for building a CNN on CIFAR-10 — directly relevant to Part 2 of this project.
+  Official Keras tutorial for building a CNN on CIFAR-10.
